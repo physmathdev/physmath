@@ -1,3 +1,20 @@
+Package: com.physmath.novibrate
+Name: NoVibrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Disables all vibration on iOS 6 (iPhone 5, iPhone5,1/iPhone5,2). Blocks the vibrator inside mediaserverd, so ring, silent, alert, app, ring/silent-switch, charging, call and custom vibration patterns are all suppressed while every sound keeps working. Requires a jailbroken device with MobileSubstrate; mediaserverd is restarted on install.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 7.0)
+Homepage: https://physmathdev.github.io/physmath/
+Installed-Size: 120
+Filename: debs/com.physmath.novibrate_1.0.0_iphoneos-arm.deb
+Size: 3294
+MD5sum: 248a8d9c4487db4ec08d67e957ad1b97
+SHA1: 2e25b944e5a416f4134d3103e91a77d7eb016d8f
+SHA256: 6479b72affee5949a87ccab9516979d07cd0d032c690aa9b7d6a5b3f7cebd359
+
 Package: com.physmath.oldtube
 Name: oldtube
 Version: 2.0.0
