@@ -96,10 +96,10 @@ Replaces: com.physmath.oldtube, com.google.ios.youtube, dev.preloading.tuberepla
 Homepage: https://physmathdev.github.io/physmath/depictions/oldtube/
 Depiction: https://physmathdev.github.io/physmath/depictions/oldtube/
 Icon: file:///Library/PreferenceBundles/OldtubePrefs.bundle/icon@full.png
-Date: Sun, 29 Nov 2026 05:23:19 GMT
+Date: Sun, 29 Nov 2026 08:06:58 GMT
 Installed-Size: 105596
 Filename: debs/com.physmath.oldtube.ios6_2.1.0_iphoneos-arm.deb
-Size: 34212744
-MD5sum: 1d22db88e5f195cf69073618a1129b72
-SHA1: b34d40d81986e08925b387d00bc40b51cd207d4c
-SHA256: 6d4b2898088b08ee13512b5f3fb9e21ce778e196f58f98b605a25210d5b7b92e
+Size: 34218812
+MD5sum: 9306a00060dd1ddcf4a679607d6cb6c2
+SHA1: 5db303afdfa0e636a02fbff903fc2e295a49983d
+SHA256: 8aba49785802dfc3d1858de1172f0ec812ea6ef42f0010b32e79bbc602211ced
