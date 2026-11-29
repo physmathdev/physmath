@@ -82,6 +82,28 @@ MD5sum: 501361dad5c8146c3c42017febb85c17
 SHA1: b3ca7ca0954c7507f34bb77218bd04743fe68b0c
 SHA256: 89f9cf3a0714685ae2393b80e95b0aa140e428c32f4e45614c93786b91085353
 
+Package: com.physmath.oldtube.ios5
+Name: oldtube (iOS 5)
+Version: 2.1.3
+Architecture: iphoneos-arm
+Description: oldtube for iOS 5: endless personal recommendations and fixed feeds for the classic YouTube app (1.0.0-1.4.0), with skeuomorphic light and dark themes, pinch-to-zoom, a playback-speed menu (0.25x-2x, including slow motion), a 1080p option and a single in-player settings menu for quality, speed and subtitles, plus working Google sign-in. 2.1.3 makes playback reliable while YouTube's SABR token check is failing: the default video stream is now the Android client (clean 360p, no token), and the control bar with the gear comes back when you tap the video. Choose "HQ (web)" in Settings to try SABR/HD. Bundles YouTube 1.4.0 patched to run on iOS 5, with the LightKit browser runtime.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 6.0)
+Conflicts: com.physmath.oldtube, com.physmath.oldtube.ios6, com.physmath.oldtube.lightkit, bag.xml.tuberepair
+Replaces: com.physmath.oldtube, com.physmath.oldtube.ios6, com.google.ios.youtube, dev.preloading.tubereplacer, com.physmath.oldtube.lightkit
+Homepage: https://physmathdev.github.io/physmath/depictions/oldtube/
+Depiction: https://physmathdev.github.io/physmath/depictions/oldtube/
+Icon: file:///Library/PreferenceBundles/OldtubePrefs.bundle/icon@full.png
+Date: Sun, 29 Nov 2026 14:52:19 GMT
+Installed-Size: 105724
+Filename: debs/com.physmath.oldtube.ios5_2.1.3_iphoneos-arm.deb
+Size: 34273412
+MD5sum: 9d29039cab368ab2c580daa01d83d5c6
+SHA1: a0f0b8aa1207c1dba983b33eca52be600fbad601
+SHA256: a1124d48eb5608cfadc3a2bb55c9008bc2652097e85603eb32c774f357ebb11c
+
 Package: com.physmath.oldtube.ios6
 Name: oldtube (iOS 6)
 Version: 2.0.0
@@ -169,3 +191,25 @@ Size: 34216812
 MD5sum: 2e5e44387a0e50c76c0bb48f947ec0bc
 SHA1: 7aed9f42c8320af51287524913327cd2068c1800
 SHA256: 291c8425365e4b27a3343a05ba99ead4712a0c1a417fc790c3db22e2eb7ec265
+
+Package: com.physmath.oldtube.ios6
+Name: oldtube (iOS 6)
+Version: 2.1.3
+Architecture: iphoneos-arm
+Description: oldtube for iOS 6: endless personal recommendations and fixed feeds for the classic YouTube app (1.0.0-1.4.0), with skeuomorphic light and dark themes, pinch-to-zoom, a playback-speed menu (0.25x-2x, including slow motion), a 1080p option and a single in-player settings menu for quality, speed and subtitles, plus working Google sign-in. 2.1.3 makes playback reliable while YouTube's SABR token check is failing: the default video stream is now the Android client (clean 360p, no token), and the control bar with the gear comes back when you tap the video. Choose "HQ (web)" in Settings to try SABR/HD. Bundles YouTube 1.4.0 and the LightKit browser runtime.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.physmath.oldtube, com.physmath.oldtube.ios5, com.physmath.oldtube.lightkit, bag.xml.tuberepair
+Replaces: com.physmath.oldtube, com.google.ios.youtube, dev.preloading.tubereplacer, com.physmath.oldtube.lightkit
+Homepage: https://physmathdev.github.io/physmath/depictions/oldtube/
+Depiction: https://physmathdev.github.io/physmath/depictions/oldtube/
+Icon: file:///Library/PreferenceBundles/OldtubePrefs.bundle/icon@full.png
+Date: Sun, 29 Nov 2026 14:52:19 GMT
+Installed-Size: 105628
+Filename: debs/com.physmath.oldtube.ios6_2.1.3_iphoneos-arm.deb
+Size: 34218186
+MD5sum: d3b0c8face9b8cb5d498d2e7566d9811
+SHA1: 2b95ffd06377ea431a41a4a8e72acbf9b6d19d5d
+SHA256: 4404be99a0706badcdfebac35abc014bbcf3e9f53b802656d3ecab8ebf788fad
