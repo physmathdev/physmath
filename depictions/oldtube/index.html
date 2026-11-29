@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>oldtube 2.1.1 (iOS 5–10) — physmath</title>
+<title>oldtube 2.1.2 (iOS 5–10) — physmath</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f6f6fb; color: #1c1c22; }
@@ -45,7 +45,7 @@
     <img src="icon.png" alt="oldtube icon">
     <div>
       <h1>oldtube</h1>
-      <div class="sub">Full YouTube client for iOS 5–10 · iOS 7–10: v2.0.0 (YouTube 2.0.0) · iOS 6: v2.1.1 (YouTube 1.4.0) · iOS 5: v2.0.0 (YouTube 1.4.0, patched) · physmath</div>
+      <div class="sub">Full YouTube client for iOS 5–10 · iOS 7–10: v2.0.0 (YouTube 2.0.0) · iOS 6: v2.1.2 (YouTube 1.4.0) · iOS 5: v2.1.2 (YouTube 1.4.0, patched) · physmath</div>
     </div>
   </div>
 
@@ -73,6 +73,16 @@
   </div>
 
   <div class="card">
+    <h2>What's new in 2.1.2 (iOS 6 and iOS 5)</h2>
+    <ul>
+      <li><strong>Playback speed is back.</strong> The gear menu has the <strong>Скорость</strong> entry again — 0.25×, 0.5×, 0.75×, Обычная, 1.25×, 1.5×, 1.75× and 2× — including the slow-motion speeds.</li>
+      <li><strong>The player is back on the stable 2.0.0 behaviour,</strong> keeping the stream-protection fix so playback no longer stops after a minute. The 2.1.0 player-bar and gear handling is kept; the 2.1.1 gear auto-hide experiment was removed.</li>
+      <li><strong>The iOS 5 package is updated too.</strong> iOS 5 now gets the same skeuomorphic light/dark themes, pinch-to-zoom and playback-speed menu as iOS 6. The iOS 7–10 package stays at 2.0.0.</li>
+    </ul>
+    <p class="muted">The 2.1.1, 2.1.0 and 2.0.0 packages remain available in the repository.</p>
+  </div>
+
+  <div class="card">
     <h2>What's new in 2.1.1 (iOS 6)</h2>
     <ul>
       <li><strong>Removed the playback-speed menu.</strong> The <strong>Скорость</strong> entry added in 2.1.0 did not actually change the playback rate on the classic 1.4.0 client, so it has been taken out. The gear menu now has just <strong>Субтитры</strong> and <strong>Качество</strong>.</li>
@@ -85,7 +95,7 @@
     <h2>What's new in 2.1.0 (iOS 6)</h2>
     <ul>
       <li><strong>Skeuomorphic light and dark themes.</strong> Both appearances now share one physical chrome — brushed metal with a glossy sheen and a bevelled edge — on the navigation bar, section headers, the player control bar and the bottom tab bar. Light is aluminium, dark is graphite, and the player gear keeps its matching chrome.</li>
-      <li><strong>Playback speed (removed in 2.1.1).</strong> The player gear gained a <strong>Скорость</strong> entry: 0.25×, 0.5×, 0.75×, Обычная, 1.25×, 1.5×, 1.75× and 2×. It did not reliably change the rate on the classic client and was removed again in 2.1.1.</li>
+      <li><strong>Playback speed (removed in 2.1.1, restored in 2.1.2).</strong> The player gear gained a <strong>Скорость</strong> entry: 0.25×, 0.5×, 0.75×, Обычная, 1.25×, 1.5×, 1.75× and 2×. It was pulled in 2.1.1 and brought back in 2.1.2.</li>
       <li><strong>Pinch to zoom.</strong> Put two fingers anywhere on the player — over the controls or the picture — to zoom in (up to 4×) and back out, like modern YouTube. The zoom reuses the app's own pinch recogniser, so the tap that shows and hides the controls keeps working exactly as before.</li>
       <li><strong>Fixed the player bar vanishing after zooming.</strong> The strip with the gear could disappear after a pinch. The zoom no longer leaves the controls hidden, and choosing a quality brings the bar right back.</li>
       <li><strong>Fixed the timer being covered by the gear.</strong> The gear now takes the CC button's own slot, and any time label is nudged aside, so the total-time digits are never hidden.</li>

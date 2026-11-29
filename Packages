@@ -60,6 +60,28 @@ MD5sum: ca99c0fb5bfa79a8f0a7fc73cb8bb4a5
 SHA1: 8c3bff3d4630c0fcd5941f0115f06f8398e4ce1c
 SHA256: 56669c17ccd86084ccdb24229eb9e742b85dde7349ec138a79aa5f53b7d3d1cc
 
+Package: com.physmath.oldtube.ios5
+Name: oldtube (iOS 5)
+Version: 2.1.2
+Architecture: iphoneos-arm
+Description: oldtube for iOS 5: endless personal recommendations and fixed feeds for the classic YouTube app (1.0.0-1.4.0), with skeuomorphic light and dark themes, pinch-to-zoom, a playback-speed menu (0.25x-2x, including slow motion), a 1080p option and a single in-player settings menu for quality, speed and subtitles, plus working Google sign-in. 2.1.2 returns the player to the stable 2.0.0 behaviour (keeping the stream-protection fix) and brings the playback-speed menu back. Bundles YouTube 1.4.0 patched to run on iOS 5, with the LightKit browser runtime.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 6.0)
+Conflicts: com.physmath.oldtube, com.physmath.oldtube.ios6, com.physmath.oldtube.lightkit, bag.xml.tuberepair
+Replaces: com.physmath.oldtube, com.physmath.oldtube.ios6, com.google.ios.youtube, dev.preloading.tubereplacer, com.physmath.oldtube.lightkit
+Homepage: https://physmathdev.github.io/physmath/depictions/oldtube/
+Depiction: https://physmathdev.github.io/physmath/depictions/oldtube/
+Icon: file:///Library/PreferenceBundles/OldtubePrefs.bundle/icon@full.png
+Date: Sun, 29 Nov 2026 12:20:20 GMT
+Installed-Size: 105692
+Filename: debs/com.physmath.oldtube.ios5_2.1.2_iphoneos-arm.deb
+Size: 34272576
+MD5sum: 501361dad5c8146c3c42017febb85c17
+SHA1: b3ca7ca0954c7507f34bb77218bd04743fe68b0c
+SHA256: 89f9cf3a0714685ae2393b80e95b0aa140e428c32f4e45614c93786b91085353
+
 Package: com.physmath.oldtube.ios6
 Name: oldtube (iOS 6)
 Version: 2.0.0
@@ -125,3 +147,25 @@ Size: 34217592
 MD5sum: e56abfd1aabbab97d4b38cfc0f27f978
 SHA1: 3f667f9068963c779ffa7750b8a313e94d14878f
 SHA256: 78fa3182795decea6b15a9447b37b63085cd95e366a036782876ebf00c481052
+
+Package: com.physmath.oldtube.ios6
+Name: oldtube (iOS 6)
+Version: 2.1.2
+Architecture: iphoneos-arm
+Description: oldtube for iOS 6: endless personal recommendations and fixed feeds for the classic YouTube app (1.0.0-1.4.0), with skeuomorphic light and dark themes, pinch-to-zoom, a playback-speed menu (0.25x-2x, including slow motion), a 1080p option and a single in-player settings menu for quality, speed and subtitles, plus working Google sign-in. 2.1.2 returns the player to the stable 2.0.0 behaviour (keeping the stream-protection fix) and brings the playback-speed menu back. Bundles YouTube 1.4.0 and the LightKit browser runtime.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.physmath.oldtube, com.physmath.oldtube.ios5, com.physmath.oldtube.lightkit, bag.xml.tuberepair
+Replaces: com.physmath.oldtube, com.google.ios.youtube, dev.preloading.tubereplacer, com.physmath.oldtube.lightkit
+Homepage: https://physmathdev.github.io/physmath/depictions/oldtube/
+Depiction: https://physmathdev.github.io/physmath/depictions/oldtube/
+Icon: file:///Library/PreferenceBundles/OldtubePrefs.bundle/icon@full.png
+Date: Sun, 29 Nov 2026 12:20:20 GMT
+Installed-Size: 105600
+Filename: debs/com.physmath.oldtube.ios6_2.1.2_iphoneos-arm.deb
+Size: 34216812
+MD5sum: 2e5e44387a0e50c76c0bb48f947ec0bc
+SHA1: 7aed9f42c8320af51287524913327cd2068c1800
+SHA256: 291c8425365e4b27a3343a05ba99ead4712a0c1a417fc790c3db22e2eb7ec265
