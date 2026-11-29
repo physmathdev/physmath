@@ -17,6 +17,7 @@ import os
 import struct
 import sys
 import tarfile
+from email.utils import formatdate
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DEBS_DIR = os.path.join(ROOT, "debs")
@@ -97,7 +98,7 @@ def stable_paragraph(fields):
     preferred = [
         "Package", "Name", "Version", "Architecture", "Description",
         "Maintainer", "Author", "Section", "Depends", "Conflicts",
-        "Replaces", "Provides", "Homepage", "Depiction", "Icon",
+        "Replaces", "Provides", "Homepage", "Depiction", "Icon", "Date",
         "Installed-Size", "Filename", "Size", "MD5sum", "SHA1", "SHA256",
     ]
     by_key = {k: v for k, v in fields}
@@ -123,8 +124,11 @@ def build_packages():
             blob = fh.read()
 
         fields = [(k, v) for k, v in fields if k not in
-                  ("Filename", "Size", "MD5sum", "SHA1", "SHA256")]
+                  ("Filename", "Size", "MD5sum", "SHA1", "SHA256", "Date")]
         fields += [
+            # Cydia's "Changes" tab keys off Date, so give every package a
+            # real one (the .deb's mtime) instead of leaving it out.
+            ("Date", formatdate(os.path.getmtime(path), usegmt=True)),
             ("Filename", f"debs/{filename}"),
             ("Size", str(len(blob))),
             ("MD5sum", hashlib.md5(blob).hexdigest()),
@@ -155,7 +159,14 @@ def main():
     write(os.path.join(ROOT, "Packages.bz2"), bz2.compress(packages))
 
     def hashes(name):
-        data = packages if name == "Packages" else gzip.compress(packages, mtime=0)
+        if name == "Packages":
+            data = packages
+        elif name == "Packages.gz":
+            data = gzip.compress(packages, mtime=0)
+        elif name == "Packages.bz2":
+            data = bz2.compress(packages)
+        else:
+            raise KeyError(name)
         return (hashlib.md5(data).hexdigest(), hashlib.sha1(data).hexdigest(),
                 hashlib.sha256(data).hexdigest(), len(data))
 
@@ -170,15 +181,15 @@ def main():
         f"Description: {DESCRIPTION}",
         "MD5Sum:",
     ]
-    for name in ("Packages", "Packages.gz"):
+    for name in ("Packages", "Packages.gz", "Packages.bz2"):
         md5, sha1, sha256, size = hashes(name)
         release.append(f" {md5} {size} {name}")
     release.append("SHA1:")
-    for name in ("Packages", "Packages.gz"):
+    for name in ("Packages", "Packages.gz", "Packages.bz2"):
         md5, sha1, sha256, size = hashes(name)
         release.append(f" {sha1} {size} {name}")
     release.append("SHA256:")
-    for name in ("Packages", "Packages.gz"):
+    for name in ("Packages", "Packages.gz", "Packages.bz2"):
         md5, sha1, sha256, size = hashes(name)
         release.append(f" {sha256} {size} {name}")
 
