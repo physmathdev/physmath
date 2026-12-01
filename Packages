@@ -12,13 +12,13 @@ Replaces: mobileterminal, mobileterminal-applesdk
 Homepage: https://physmathdev.github.io/physmath/depictions/femboyterminal/
 Depiction: https://physmathdev.github.io/physmath/depictions/femboyterminal/
 Icon: file:///Applications/FemboyTerminal.app/Icon-60@2x.png
-Date: Tue, 01 Dec 2026 15:35:05 GMT
+Date: Tue, 01 Dec 2026 15:40:53 GMT
 Installed-Size: 4208
 Filename: debs/com.physmath.femboyterminal_1.0.0_iphoneos-arm.deb
-Size: 2641114
-MD5sum: 18bdd2b7b091da3a3b71a8dc421900b6
-SHA1: 156d2b72cf1dc2a28fd4c10ffc966509ce4df3e5
-SHA256: 303c8c313c7ca4cf8d45da3685bea91f0d5361a5116cb10cbb4097f66c4cd05e
+Size: 2642216
+MD5sum: 7664efcafd6f22957e1f9ac832cc86d5
+SHA1: f92f22dec3eb83660a6183ef5563b788b7283373
+SHA256: 1949b0b22c3f1269cab4b1b1ad2c442404c58802ad3d9acc0954c763fea41d2f
 
 Package: com.physmath.novibrate
 Name: NoVibrate
