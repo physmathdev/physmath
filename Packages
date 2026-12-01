@@ -1,3 +1,25 @@
+Package: com.physmath.femboyterminal
+Name: FemboyTerminal
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: A pink Material 3 Expressive terminal for iOS 6-10. Repaints MobileTerminal with a light or dark theme, installs the boykisser artwork behind the console, uses a cropped pink icon and renders with the JetBrains Mono typeface. Switch between the light and dark palettes from Settings -> Theme inside the app.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 11.0), dpkg (>= 1.14.25-8), bash, coreutils, ncurses, system-cmds
+Conflicts: mobileterminal, mobileterminal-applesdk
+Replaces: mobileterminal, mobileterminal-applesdk
+Homepage: https://physmathdev.github.io/physmath/depictions/femboyterminal/
+Depiction: https://physmathdev.github.io/physmath/depictions/femboyterminal/
+Icon: file:///Applications/FemboyTerminal.app/Icon-60@2x.png
+Date: Tue, 01 Dec 2026 15:35:05 GMT
+Installed-Size: 4208
+Filename: debs/com.physmath.femboyterminal_1.0.0_iphoneos-arm.deb
+Size: 2641114
+MD5sum: 18bdd2b7b091da3a3b71a8dc421900b6
+SHA1: 156d2b72cf1dc2a28fd4c10ffc966509ce4df3e5
+SHA256: 303c8c313c7ca4cf8d45da3685bea91f0d5361a5116cb10cbb4097f66c4cd05e
+
 Package: com.physmath.novibrate
 Name: NoVibrate
 Version: 1.0.0
