@@ -260,7 +260,7 @@ SHA256: a1aa89cc704c80561d6bb2b6ef38f9538c16ced38e9c86a9f90ae6f2279f6400
 
 Package: mobileterminal-applesdk
 Name: MobileTerminal
-Version: 520-2p1
+Version: 520-2p2
 Architecture: iphoneos-arm
 Description: A Terminal emulator for iOS. Patched so the terminal text is pink and the terminal background is dark pink.
 Maintainer: physmath <physmathdev@users.noreply.github.com>
@@ -270,10 +270,10 @@ Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.2), dpkg (>= 1.14.25-8), 
 Conflicts: mobileterminal, com.physmath.femboyterminal
 Replaces: mobileterminal, com.physmath.femboyterminal
 Icon: file:///Applications/Terminal.app/Icon.png
-Date: Wed, 02 Dec 2026 06:12:40 GMT
-Installed-Size: 764
-Filename: debs/mobileterminal-applesdk_520-2p1_iphoneos-arm.deb
-Size: 247922
-MD5sum: 3cdbb2818adc1f13a0ab98fb53a551a2
-SHA1: 80c622550e3c0191b6b0ded7cd75934f5043d9fd
-SHA256: db432805e2c5c3ec1f1172574ee3a8ac58f8365a2582dc20643781a7432ed3bc
+Date: Wed, 02 Dec 2026 06:21:27 GMT
+Installed-Size: 772
+Filename: debs/mobileterminal-applesdk_520-2p2_iphoneos-arm.deb
+Size: 250048
+MD5sum: 40dfaaa7a4c43c5cd95a4dedd415e6b9
+SHA1: c67b8700cf09c8d8c26c807f206f221877a7d2d9
+SHA256: 4e4b3cbc93dcc3d74755d91bb269d694aa4e4f5d7d87cbe62a7aa0dfd92c752a
