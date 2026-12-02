@@ -260,9 +260,9 @@ SHA256: a1aa89cc704c80561d6bb2b6ef38f9538c16ced38e9c86a9f90ae6f2279f6400
 
 Package: mobileterminal-applesdk
 Name: MobileTerminal
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
-Description: A Terminal emulator for iOS, restyled with a pink Material 3 Expressive theme: tonal surfaces, pill-shaped rows and pink accents across the terminal, settings and shortcut menu.
+Description: A Terminal emulator for iOS with a pink terminal (pink text on a dark pink background) and a Material 3 Expressive settings screen (tonal surfaces, pill-shaped rows, pink accents).
 Maintainer: physmath <physmathdev@users.noreply.github.com>
 Author: MobileTerminal <mobileterminal@googlegroups.com>
 Section: Terminal Support
@@ -270,10 +270,10 @@ Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.2), dpkg (>= 1.14.25-8), 
 Conflicts: mobileterminal, com.physmath.femboyterminal
 Replaces: mobileterminal, com.physmath.femboyterminal
 Icon: file:///Applications/Terminal.app/Icon.png
-Date: Wed, 02 Dec 2026 06:53:40 GMT
+Date: Wed, 02 Dec 2026 07:09:24 GMT
 Installed-Size: 772
-Filename: debs/mobileterminal-applesdk_1.0.0_iphoneos-arm.deb
-Size: 255896
-MD5sum: 39fee012374dabb065018c8998254980
-SHA1: ff0ebdf2b934cce181b4b1f677e342d84b213499
-SHA256: 67fa59b341483ae4a5ce57cd8d1d61b18b1701e9269a3bd8719f71ae38fc81e0
+Filename: debs/mobileterminal-applesdk_1.0.1_iphoneos-arm.deb
+Size: 253266
+MD5sum: 1aab9356aaf9aa55390dc980c71d346f
+SHA1: 661a7fb103028748ba0791671715c5eeb3ab29ed
+SHA256: cf3b2cf562792e05ca9199c794b86d0bb81c9d432f005e98a25550bdba0cfd4a
