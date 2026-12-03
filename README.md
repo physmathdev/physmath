@@ -43,7 +43,7 @@ paste the URL above, then install anything from the list below.
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 6</sub> | `2.1.3` | YouTube 1.4.0 rebuilt for iOS 6. Defaults to the token-free Android 360p stream so playback keeps working while YouTube rejects the SABR token; HQ (web) option, pinch-to-zoom, speed menu and light/dark themes. |
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 5</sub> | `2.1.3` | The iOS 5 build: patched executable plus a small compatibility shim for the iOS 6 runtime pieces iOS 5 lacks. Same feature set as the iOS 6 build. |
 | <img src="assets/pinkterminal.png" width="40" alt=""> | **PinkTerminal**<br><sub>iOS 6–10</sub> | `1.0.0` | MobileTerminal 520-2 in pink: pink text on a dark pink background, **boykisser cats falling behind the console**, a pre-rounded icon, and a flat **Material 3 Expressive** settings section. Full-screen on iPhone 5. |
-| <img src="https://img.shields.io/badge/-%F0%9F%94%87-eeeeee?style=flat-square" width="40" alt=""> | **NoVibrate**<br><sub>iOS 6</sub> | `1.0.0` | Silences every vibration on iOS 6 — ring, silent, alerts, apps, charging and calls — while all sounds keep working. |
+| <div align="center" style="font-size:26px">🔇</div> | **NoVibrate**<br><sub>iOS 6</sub> | `1.0.0` | Silences every vibration on iOS 6 — ring, silent, alerts, apps, charging and calls — while all sounds keep working. |
 
 <sub>Older versions stay available in Cydia’s version picker. The `oldtube` packages conflict with each other — install the one that matches your iOS.</sub>
 
