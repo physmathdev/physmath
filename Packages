@@ -277,3 +277,23 @@ Size: 341002
 MD5sum: cdf70091945b3b7c143659bc3b831de3
 SHA1: c4fa6d30cc6b218c6a1087515970d7f142925461
 SHA256: bc671b926f1dcf201dbdceb321f6938a4519a5f0f05c1183f75e3ed1b12b1466
+
+Package: com.physmath.volumehud26
+Name: VolumeHUD26
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Replaces the old iOS 6 volume and ring/silent HUDs with the compact vertical pill introduced in iOS 13 and used through iOS 18. The large square alerts are replaced by translucent pills next to the volume buttons: they slide in, show the volume level or speaker/bell glyph, collapse into a thin bar after a second, and then slide away. Portrait and landscape are supported, including speaker, headphone and ring/silent icons. Requires a jailbroken iOS 6 device with MobileSubstrate.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.physmath.volumehud13
+Replaces: com.physmath.volumehud13
+Homepage: https://physmathdev.github.io/physmath/
+Date: Sat, 19 Dec 2026 13:29:08 GMT
+Installed-Size: 156
+Filename: debs/com.physmath.volumehud26_1.0.0_iphoneos-arm.deb
+Size: 22310
+MD5sum: 5f4e0a7090f69f08fdb93f4f453d72bb
+SHA1: 4a396d8652cac051b5aa726124239a1235b30150
+SHA256: 30c6f142ee9537f79349552a9b53c69c0ef074c8458ecb72885582aa29b4c9be

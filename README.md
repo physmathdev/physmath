@@ -11,7 +11,7 @@
 
 <p align="center">
   <img alt="iOS 5–10" src="https://img.shields.io/badge/iOS-5.0%E2%80%9310-ff375f?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="5 packages" src="https://img.shields.io/badge/packages-5-6c5ce7?style=for-the-badge">
+  <img alt="6 packages" src="https://img.shields.io/badge/packages-6-6c5ce7?style=for-the-badge">
   <img alt="GitHub Pages" src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
@@ -44,6 +44,7 @@ paste the URL above, then install anything from the list below.
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 5</sub> | `2.1.3` | The iOS 5 build: patched executable plus a small compatibility shim for the iOS 6 runtime pieces iOS 5 lacks. Same feature set as the iOS 6 build. |
 | <img src="assets/pinkterminal.png" width="40" alt=""> | **PinkTerminal**<br><sub>iOS 6–10</sub> | `1.0.0` | MobileTerminal 520-2 in pink: pink text on a dark pink background, **boykisser cats falling behind the console**, a pre-rounded icon, and a flat **Material 3 Expressive** settings section. Full-screen on iPhone 5. |
 | <div align="center" style="font-size:26px">🔇</div> | **NoVibrate**<br><sub>iOS 6</sub> | `1.0.0` | Silences every vibration on iOS 6 — ring, silent, alerts, apps, charging and calls — while all sounds keep working. |
+| <div align="center" style="font-size:26px">🔊</div> | **VolumeHUD26**<br><sub>iOS 6</sub> | `1.0.0` | Replaces the old square volume and ring/silent HUDs with the compact iOS 13–18 pill next to the volume buttons: translucent track, speaker/headphone/bell glyph, slide-in animation, collapses into a thin bar after a second. Portrait and landscape. |
 
 <sub>Older versions stay available in Cydia’s version picker. The `oldtube` packages conflict with each other — install the one that matches your iOS.</sub>
 
@@ -60,7 +61,7 @@ paste the URL above, then install anything from the list below.
 ## Good to know
 
 - **Made for old devices.** Everything here is tested on an iPhone 5 running iOS 6.1.4.
-- **MobileSubstrate** is required for tweaks (`PinkTerminal`, `NoVibrate`) and is pulled in automatically.
+- **MobileSubstrate** is required for tweaks (`PinkTerminal`, `NoVibrate`, `VolumeHUD26`) and is pulled in automatically.
 - **No tracking, no accounts, no ads.** Just packages served from GitHub Pages.
 - **Old versions are kept** so you can downgrade if a new build misbehaves.
 
