@@ -289,11 +289,12 @@ Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 7.0)
 Conflicts: com.physmath.volumehud13
 Replaces: com.physmath.volumehud13
-Homepage: https://physmathdev.github.io/physmath/
-Date: Sat, 19 Dec 2026 13:29:08 GMT
+Homepage: https://physmathdev.github.io/physmath/depictions/volumehud26/
+Depiction: https://physmathdev.github.io/physmath/depictions/volumehud26/
+Date: Sat, 19 Dec 2026 13:42:52 GMT
 Installed-Size: 156
 Filename: debs/com.physmath.volumehud26_1.0.0_iphoneos-arm.deb
-Size: 22310
-MD5sum: 5f4e0a7090f69f08fdb93f4f453d72bb
-SHA1: 4a396d8652cac051b5aa726124239a1235b30150
-SHA256: 30c6f142ee9537f79349552a9b53c69c0ef074c8458ecb72885582aa29b4c9be
+Size: 22328
+MD5sum: 037e2b520575020ad6379227e90582c4
+SHA1: 395315fb8009537d29c59f890a1fb00bc776c41c
+SHA256: 7d020ec24f352ad5b8180840538a13c2c229e5c303eb0ddf9c1ca72333b7fada

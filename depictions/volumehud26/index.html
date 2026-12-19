@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VolumeHUD26 (iOS 6) — physmath</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f6f6fb; color: #1c1c22; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  .back { color: #6b6b76; text-decoration: none; font-size: 14px; }
+  .back:hover { color: #6c5ce7; }
+  .hero { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; margin: 26px 0 22px; }
+  .hero img { width: 104px; height: 104px; border-radius: 23px; box-shadow: 0 10px 28px rgba(0,0,0,.18); margin-right: 18px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .hero h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+  .hero .sub { color: #6b6b76; font-size: 14px; }
+  .badges { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 0 24px; }
+  .badge { background: #ffffff; border: 1px solid rgba(128,128,128,.22); color: #6b6b76; border-radius: 999px; padding: 5px 11px; font-size: 12px; margin: 0 6px 6px 0; }
+  .card { background: #ffffff; border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .card h2 { margin: 0 0 10px; font-size: 17px; }
+  .card p { margin: 0 0 10px; font-size: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  li { margin: 4px 0; }
+  ol { margin: 0; padding-left: 20px; font-size: 14px; }
+  .source { display: -webkit-box; display: -webkit-flex; display: flex; margin-top: 12px; }
+  .source input { -webkit-flex: 1; flex: 1; min-width: 0; padding: 11px 13px; border-radius: 12px; border: 1px solid rgba(128,128,128,.35); background: #f6f6fb; color: #1c1c22; font: inherit; font-size: 13px; }
+  .source button, .btn { padding: 11px 15px; border: 0; border-radius: 12px; background: #6c5ce7; color: #fff; font: inherit; font-weight: 600; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+  .source button { margin-left: 8px; }
+  .source button:hover, .btn:hover { filter: brightness(1.1); }
+  .buttons { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-top: 14px; }
+  .buttons .btn { margin: 0 8px 8px 0; }
+  .btn.secondary { background: transparent; color: #6c5ce7; border: 1px solid #6c5ce7; }
+  .muted { color: #6b6b76; font-size: 13px; }
+  footer { margin-top: 34px; text-align: center; color: #6b6b76; font-size: 13px; }
+  a { color: #6c5ce7; }
+  code { font-size: 13px; }
+  .shots { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 4px -5px 0; }
+  .shot { -webkit-flex: 1 1 140px; flex: 1 1 140px; min-width: 132px; margin: 0 5px 10px; text-align: center; }
+  .shot img { display: block; width: 100%; max-width: 136px; margin: 0 auto 6px; background: #000; border-radius: 14px; }
+  .shot span { color: #6b6b76; font-size: 12px; }
+  .pill-list { list-style: none; padding-left: 0; }
+  .pill-list li { padding-left: 24px; position: relative; }
+  .pill-list li:before { content: "•"; position: absolute; left: 6px; color: #6c5ce7; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../">← physmath repository</a>
+
+  <div class="hero">
+    <img src="icon.png" alt="VolumeHUD26 icon">
+    <div>
+      <h1>VolumeHUD26</h1>
+      <div class="sub">iOS 13–18 style volume &amp; ring/silent HUD for iOS 6 · v1.0.0 · physmath</div>
+    </div>
+  </div>
+
+  <div class="badges">
+    <span class="badge">iOS 6.0 – 6.1.x</span>
+    <span class="badge">iPhone 5 tested</span>
+    <span class="badge">Tweaks</span>
+    <span class="badge">iphoneos-arm</span>
+    <span class="badge">Free</span>
+  </div>
+
+  <div class="card">
+    <h2>About</h2>
+    <p><strong>VolumeHUD26</strong> replaces the old square iOS 6 volume alert and the square ring/silent indicator with the compact translucent pill introduced in iOS 13 and used through iOS 18.</p>
+    <p>The original SpringBoard HUD views stay in the hierarchy, hidden, so volume button handling, lock screen rules, volume HUD reuse and the “no volume control” route handling keep working exactly as Apple wrote them. Only the visible HUD is replaced.</p>
+    <ul>
+      <li><strong>Portrait:</strong> a thin vertical pill on the left, next to the volume buttons.</li>
+      <li><strong>Landscape:</strong> a horizontal pill centered along the top edge.</li>
+      <li><strong>Volume:</strong> translucent dark track with a light fill, a speaker glyph with 1–3 sound waves (or a slash at zero), and a headphones glyph when headphones are connected.</li>
+      <li><strong>Ring / Silent:</strong> a light pill with a ringing bell when the ringer is on, and a dark pill with a slashed bell in silent mode.</li>
+      <li><strong>Animation:</strong> slides in from the nearest edge, collapses into a thin bar after about a second, re-expands on the next volume change, then slides back out.</li>
+      <li><strong>No side effects:</strong> brightness, rotation lock and other SpringBoard HUDs are left untouched.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Preview</h2>
+    <div class="shots">
+      <div class="shot"><img src="volume.png" alt="Volume HUD"><span>Volume · expanded</span></div>
+      <div class="shot"><img src="ringer-ring.png" alt="Ring HUD"><span>Ring · expanded</span></div>
+      <div class="shot"><img src="ringer-silent.png" alt="Silent HUD"><span>Silent · expanded</span></div>
+      <div class="shot"><img src="volume-collapsed.png" alt="Volume HUD collapsed"><span>Volume · collapsed</span></div>
+      <div class="shot"><img src="ringer-ring-collapsed.png" alt="Ring HUD collapsed"><span>Ring · collapsed</span></div>
+      <div class="shot"><img src="ringer-silent-collapsed.png" alt="Silent HUD collapsed"><span>Silent · collapsed</span></div>
+    </div>
+    <p class="muted">Portrait previews captured on an iPhone 5 (iPhone5,1) running iOS 6.1.4; landscape uses the same pill rotated along the top edge.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's new in 1.0.0</h2>
+    <ul>
+      <li>First release of VolumeHUD26, replacing the earlier VolumeHUD13 test build.</li>
+      <li>Compact iOS 13–18 style pill for volume, with speaker, muted speaker and headphones glyphs.</li>
+      <li>Matching pill for the ring/silent switch: ringing bell or slashed silent bell.</li>
+      <li>Slide-in / collapse / slide-out animations, portrait and landscape geometry, and automatic respring after install.</li>
+      <li>Conflicts with and replaces <code>com.physmath.volumehud13</code>, so there is never more than one HUD tweak active.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Add the source below in Cydia, Sileo or Zebra.</li>
+      <li>Search for <strong>VolumeHUD26</strong> and install it.</li>
+      <li>SpringBoard resprings automatically — then press the volume buttons or flip the mute switch.</li>
+    </ol>
+    <div class="source">
+      <input id="url" readonly>
+      <button id="copy">Copy</button>
+    </div>
+    <div class="buttons">
+      <a class="btn" id="sileo" href="#">Add to Sileo</a>
+      <a class="btn secondary" id="cydia" href="#">Add to Cydia</a>
+    </div>
+    <p class="muted">Package <code>com.physmath.volumehud26</code> · iOS 6.0–6.1.x · MobileSubstrate 0.9.5000 or newer.</p>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul>
+      <li>Jailbroken iOS 6.0 – 6.1.x (armv7 / armv7s) with MobileSubstrate.</li>
+      <li>Tested on iPhone 5 (<code>iPhone5,1</code>, iOS 6.1.4 <code>10B350</code>); also expected to work on iPhone 4 (<code>iPhone3,1</code>, iOS 6.1.3/6.1.4).</li>
+      <li>No preferences or configuration needed. Uninstall restores the stock square HUDs.</li>
+    </ul>
+  </div>
+
+  <footer>physmath repository · <a href="../../">physmathdev.github.io/physmath</a></footer>
+</div>
+
+<script>
+(function () {
+  var repo = "https://physmathdev.github.io/physmath/";
+  document.getElementById("url").value = repo;
+  document.getElementById("sileo").href = "sileo://source/" + repo;
+  document.getElementById("cydia").href = "cydia://url/https://cydia.saurik.com/api/share#?source=" + encodeURIComponent(repo);
+  document.getElementById("copy").onclick = function () {
+    var input = document.getElementById("url");
+    input.select();
+    if (navigator.clipboard) navigator.clipboard.writeText(repo);
+    else document.execCommand("copy");
+    this.textContent = "Copied";
+    var btn = this;
+    setTimeout(function () { btn.textContent = "Copy"; }, 1500);
+  };
+})();
+</script>
+</body>
+</html>
