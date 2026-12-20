@@ -11,13 +11,34 @@ Conflicts: com.physmath.animelockclock
 Replaces: com.physmath.animelockclock
 Homepage: https://physmathdev.github.io/physmath/depictions/anitime6/
 Depiction: https://physmathdev.github.io/physmath/depictions/anitime6/
-Date: Sun, 20 Dec 2026 05:53:56 GMT
-Installed-Size: 636
+Icon: file:///Library/PreferenceBundles/AniTime6Preferences.bundle/icon@full.png
+Date: Sun, 20 Dec 2026 17:36:15 GMT
+Installed-Size: 720
 Filename: debs/com.physmath.anitime6_1.0.0_iphoneos-arm.deb
-Size: 160094
-MD5sum: 7736c330fbb88865655fd81ea9adef66
-SHA1: c393aa41e63c6c00def5f87e7b490c04323a84bf
-SHA256: b10d7a5e5064bbc31979d53a112f196978fbb5281e232357222483c3685c5440
+Size: 238194
+MD5sum: 2e79b16ef478854e21c6a0a44b7d517e
+SHA1: 12ea38e30160994f24fe785f2ae9118b58c466bc
+SHA256: 2b596dbc0aec2aac44010652e10349ab72866bd40659032ad4a689e37753ed73
+
+Package: com.physmath.m3keyboard6
+Name: Material 3 Keyboard 6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Material 3 Expressive keyboard for iOS 6. Restyles every iOS 6 system keyboard and the Emoji keyboard (all languages and Emoji) with tonal surfaces, bold rounded keys, expressive press animations and dynamic accent colours. Includes switchable contrast levels (Standard / Medium / High), six Material You accent palettes and a hue-wheel colour picker for absolutely any contrast/accent colour. Also supports a custom photo keyboard background: keys become translucent glass so the picture remains visible, and the custom background can be disabled at any time. Optional falling snowflakes and flying Boykisser cats can be enabled in Settings. Caps/Shift letters are drawn larger, lowercase letters smaller, and the active Shift/Caps Lock key is highlighted. Contrast can be changed from Settings or directly on the keyboard with three-finger swipes: left/right changes contrast, up/down changes accent colour. Requires a jailbroken iOS 6 device with MobileSubstrate.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 6.0), firmware (<< 7.0)
+Homepage: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
+Depiction: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
+Icon: file:///Library/PreferenceBundles/M3Keyboard6Preferences.bundle/icon@full.png
+Date: Sun, 20 Dec 2026 17:36:14 GMT
+Installed-Size: 488
+Filename: debs/com.physmath.m3keyboard6_1.0.0_iphoneos-arm.deb
+Size: 98628
+MD5sum: 28e4941692c27f15f3f86381099929d4
+SHA1: b193add8cb4d46dcf185d9b0b40b77e3873a3e9e
+SHA256: 5706d109a99cce9c5ed8b0917b0aea84d1219f7baa420a35d58ab00a4ebbe2e4
 
 Package: com.physmath.novibrate
 Name: NoVibrate
@@ -312,10 +333,11 @@ Conflicts: com.physmath.volumehud13
 Replaces: com.physmath.volumehud13
 Homepage: https://physmathdev.github.io/physmath/depictions/volumehud26/
 Depiction: https://physmathdev.github.io/physmath/depictions/volumehud26/
-Date: Sat, 19 Dec 2026 13:42:52 GMT
+Icon: file:///Library/VolumeHUD26/icon.png
+Date: Sun, 20 Dec 2026 17:36:15 GMT
 Installed-Size: 156
 Filename: debs/com.physmath.volumehud26_1.0.0_iphoneos-arm.deb
-Size: 22328
-MD5sum: 037e2b520575020ad6379227e90582c4
-SHA1: 395315fb8009537d29c59f890a1fb00bc776c41c
-SHA256: 7d020ec24f352ad5b8180840538a13c2c229e5c303eb0ddf9c1ca72333b7fada
+Size: 74656
+MD5sum: 77f40f70e5d9698dc8c1d77d2ebd0806
+SHA1: d509a88a1c31be05016878c92e0dd2f966352ec4
+SHA256: 1a7b3728aee0fb8162a14f58bb58760f206cf5021f28b3c4737d9781dd18af80

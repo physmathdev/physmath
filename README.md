@@ -11,7 +11,7 @@
 
 <p align="center">
   <img alt="iOS 5–10" src="https://img.shields.io/badge/iOS-5.0%E2%80%9310-ff375f?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="7 packages" src="https://img.shields.io/badge/packages-7-6c5ce7?style=for-the-badge">
+  <img alt="8 packages" src="https://img.shields.io/badge/packages-8-6c5ce7?style=for-the-badge">
   <img alt="GitHub Pages" src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
@@ -40,6 +40,7 @@ paste the URL above, then install anything from the list below.
 | | Package | Version | What it is |
 |:--:|:--|:--:|:--|
 | <img src="assets/anitime6.png" width="40" alt=""> | [**AniTime6**](https://physmathdev.github.io/physmath/depictions/anitime6/)<br><sub>iOS 6</sub> | `1.0.0` | AniTime 1.0.3 ported to the iOS 6 lock screen: four pixel-art anime girls hold the clock digits with the original GIF animations. Keeps the iOS 6 top bar, wallpaper, notifications and camera grabber, plus live Settings options for style, size, spacing, date and 12/24-hour time. |
+| <img src="assets/m3keyboard6.png" width="40" alt=""> | [**Material 3 Keyboard 6**](https://physmathdev.github.io/physmath/depictions/m3keyboard6/)<br><sub>iOS 6</sub> | `1.0.0` | Material 3 Expressive keyboard for iOS 6: all system languages and the Emoji keyboard restyled with tonal rounded keys, press animations, a full hue-wheel custom accent colour, contrast levels, translucent glass keys over a custom photo background, falling snowflakes and Boykisser cats, plus live Settings. |
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 7–10</sub> | `2.1.1` | The classic YouTube 2.0.0 app rebuilt: sign-in, home feed, subscriptions, search, playlists, comments, up to 1080p, pinch-to-zoom, 0.25–2× speed, and a **Material 3 Expressive** watch screen and in-player settings sheet. |
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 6</sub> | `2.1.3` | YouTube 1.4.0 rebuilt for iOS 6. Defaults to the token-free Android 360p stream so playback keeps working while YouTube rejects the SABR token; HQ (web) option, pinch-to-zoom, speed menu and light/dark themes. |
 | <img src="assets/oldtube.png" width="40" alt=""> | **oldtube**<br><sub>iOS 5</sub> | `2.1.3` | The iOS 5 build: patched executable plus a small compatibility shim for the iOS 6 runtime pieces iOS 5 lacks. Same feature set as the iOS 6 build. |
@@ -62,7 +63,7 @@ paste the URL above, then install anything from the list below.
 ## Good to know
 
 - **Made for old devices.** Everything here is tested on an iPhone 5 running iOS 6.1.4.
-- **MobileSubstrate** is required for tweaks (`AniTime6`, `PinkTerminal`, `NoVibrate`, `VolumeHUD26`) and is pulled in automatically.
+- **MobileSubstrate** is required for tweaks (`AniTime6`, `Material 3 Keyboard 6`, `PinkTerminal`, `NoVibrate`, `VolumeHUD26`) and is pulled in automatically.
 - **No tracking, no accounts, no ads.** Just packages served from GitHub Pages.
 - **Old versions are kept** so you can downgrade if a new build misbehaves.
 
