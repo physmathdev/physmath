@@ -1,3 +1,24 @@
+Package: com.physmath.anitime6
+Name: AniTime6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: iOS 6 port of AniTime. Four animated pixel-art anime girls hold the clock digits on the lock screen; digit animations come from the AniTime bundle. Keeps the original iOS 6 lock screen top bar, wallpaper, slide-to-unlock bar, notifications and camera grabber. Includes Settings options for animated/static style, clock size, spacing, date and time format.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.physmath.animelockclock
+Replaces: com.physmath.animelockclock
+Homepage: https://physmathdev.github.io/physmath/depictions/anitime6/
+Depiction: https://physmathdev.github.io/physmath/depictions/anitime6/
+Date: Sun, 20 Dec 2026 05:53:56 GMT
+Installed-Size: 636
+Filename: debs/com.physmath.anitime6_1.0.0_iphoneos-arm.deb
+Size: 160094
+MD5sum: 7736c330fbb88865655fd81ea9adef66
+SHA1: c393aa41e63c6c00def5f87e7b490c04323a84bf
+SHA256: b10d7a5e5064bbc31979d53a112f196978fbb5281e232357222483c3685c5440
+
 Package: com.physmath.novibrate
 Name: NoVibrate
 Version: 1.0.0

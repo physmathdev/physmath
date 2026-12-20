@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AniTime6 (iOS 6) — physmath</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f6f6fb; color: #1c1c22; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  .back { color: #6b6b76; text-decoration: none; font-size: 14px; }
+  .back:hover { color: #6c5ce7; }
+  .hero { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; margin: 26px 0 22px; }
+  .hero img { width: 104px; height: 104px; border-radius: 23px; box-shadow: 0 10px 28px rgba(0,0,0,.18); margin-right: 18px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .hero h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+  .hero .sub { color: #6b6b76; font-size: 14px; }
+  .badges { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 0 24px; }
+  .badge { background: #ffffff; border: 1px solid rgba(128,128,128,.22); color: #6b6b76; border-radius: 999px; padding: 5px 11px; font-size: 12px; margin: 0 6px 6px 0; }
+  .card { background: #ffffff; border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .card h2 { margin: 0 0 10px; font-size: 17px; }
+  .card p { margin: 0 0 10px; font-size: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  li { margin: 4px 0; }
+  .muted { color: #6b6b76; font-size: 13px; }
+  footer { margin-top: 34px; text-align: center; color: #6b6b76; font-size: 13px; }
+  a { color: #6c5ce7; }
+  code { font-size: 13px; }
+  .shots { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 4px -5px 0; }
+  .shot { -webkit-flex: 1 1 200px; flex: 1 1 200px; min-width: 180px; margin: 0 5px 10px; text-align: center; }
+  .shot img { display: block; width: 100%; max-width: 280px; margin: 0 auto 6px; background: #000; border-radius: 14px; }
+  .shot span { color: #6b6b76; font-size: 12px; }
+  .source { display: -webkit-box; display: -webkit-flex; display: flex; margin-top: 12px; }
+  .source input { -webkit-flex: 1; flex: 1; min-width: 0; padding: 11px 13px; border-radius: 12px; border: 1px solid rgba(128,128,128,.35); background: #f6f6fb; color: #1c1c22; font: inherit; font-size: 13px; }
+  .source button, .btn { padding: 11px 15px; border: 0; border-radius: 12px; background: #6c5ce7; color: #fff; font: inherit; font-weight: 600; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+  .source button { margin-left: 8px; }
+  .source button:hover, .btn:hover { filter: brightness(1.1); }
+  .buttons { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-top: 14px; }
+  .buttons .btn { margin: 0 8px 8px 0; }
+  .btn.secondary { background: transparent; color: #6c5ce7; border: 1px solid #6c5ce7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../">← physmath repository</a>
+
+  <div class="hero">
+    <img src="icon.png" alt="AniTime6 icon">
+    <div>
+      <h1>AniTime6</h1>
+      <div class="sub">AniTime for iOS 6 · v1.0.0 · physmath</div>
+    </div>
+  </div>
+
+  <div class="badges">
+    <span class="badge">iOS 6.0 – 6.1.x</span>
+    <span class="badge">armv7 / armv7s</span>
+    <span class="badge">iPhone 5 tested</span>
+    <span class="badge">Tweaks</span>
+    <span class="badge">iphoneos-arm</span>
+    <span class="badge">Free</span>
+  </div>
+
+  <div class="card">
+    <h2>About</h2>
+    <p><strong>AniTime6</strong> is a full port of the original <strong>AniTime 1.0.3</strong> lock-screen clock to iOS 6. Four pixel-art anime girls hold the clock digits, and every digit keeps the animation and the per-frame timing from the original AniTime GIFs.</p>
+    <p>The tweak keeps the original iOS 6 top bar, wallpaper, slide-to-unlock bar, notifications and camera grabber. Only the stock text clock and date are hidden; the anime clock is drawn over the top bar, so the bar stays visible as the background.</p>
+    <ul>
+      <li>Original AniTime animated sprites: <code>0–9</code>, colon and dot, decoded with ImageIO on iOS 6.</li>
+      <li>Original per-frame GIF delays are preserved, so each girl animates at the same speed as in AniTime.</li>
+      <li>Only the digits that change are updated on a minute tick; the rest keep animating without resetting.</li>
+      <li>Animations stop when the lock screen goes away and start again when the device is locked.</li>
+      <li>The localized date line is kept above the clock, for example <em>Суббота, 19 декабря</em> for Russian.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Settings</h2>
+    <p>A PreferenceLoader panel is available at <strong>Settings → AniTime6</strong>:</p>
+    <ul>
+      <li><strong>Enabled</strong> — turn the clock on or off.</li>
+      <li><strong>Animation Style</strong> — Animated or Static sprites.</li>
+      <li><strong>Clock Size</strong> — Small, Compact or Normal.</li>
+      <li><strong>Digit Spacing</strong> — Very Tight, Tight, Normal or Wide.</li>
+      <li><strong>Hide Date</strong> — hide the date line above the clock.</li>
+      <li><strong>Time Format</strong> — 24-hour or 12-hour.</li>
+    </ul>
+    <p>All options apply immediately through a Darwin notification; no respring is needed.</p>
+  </div>
+
+  <div class="card">
+    <h2>Preview</h2>
+    <div class="shots">
+      <div class="shot"><img src="preview.png" alt="AniTime6 lock screen preview"><span>Lock screen with the iOS 6 top bar</span></div>
+      <div class="shot"><img src="preview.gif" alt="AniTime6 animated preview"><span>Animated preview (GIF)</span></div>
+    </div>
+    <p class="muted">Preview based on the original AniTime sprites and the iOS 6 lock screen layout.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's new in 1.0.0</h2>
+    <ul>
+      <li>First public AniTime6 release, built from the original AniTime 1.0.3 assets.</li>
+      <li>Animated and static sprite sets, three clock sizes, four spacing presets, date toggle and 12/24-hour format.</li>
+      <li>Settings panel with live updates and a Darwin notification for instant changes.</li>
+      <li>The original iOS 6 lock-screen top bar is restored and kept visible.</li>
+      <li>Fixed a Preferences crash when opening the style, size, spacing or time-format lists.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul>
+      <li>Jailbroken iOS 6.0 – 6.1.x (armv7 / armv7s) with MobileSubstrate.</li>
+      <li>PreferenceLoader for the Settings panel.</li>
+      <li>Tested on iPhone 5 (<code>iPhone5,1</code>, iOS 6.1.4 <code>10B350</code>).</li>
+      <li>Conflicts with and replaces the older <code>com.physmath.animelockclock</code>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Repository</h2>
+    <p>AniTime6 is available from the physmath repository.</p>
+    <div class="source">
+      <input id="url" readonly>
+      <button id="copy">Copy</button>
+    </div>
+    <div class="buttons">
+      <a class="btn" id="sileo" href="#">Add to Sileo</a>
+      <a class="btn secondary" id="cydia" href="#">Add to Cydia</a>
+    </div>
+    <p class="muted">Package <code>com.physmath.anitime6</code> · iOS 6.0–6.1.x · MobileSubstrate 0.9.5000 or newer.</p>
+  </div>
+
+  <footer>physmath repository · <a href="../../">physmathdev.github.io/physmath</a></footer>
+</div>
+
+<script>
+(function () {
+  var repo = "https://physmathdev.github.io/physmath/";
+  document.getElementById("url").value = repo;
+  document.getElementById("sileo").href = "sileo://source/" + repo;
+  document.getElementById("cydia").href = "cydia://url/https://cydia.saurik.com/api/share#?source=" + encodeURIComponent(repo);
+  document.getElementById("copy").onclick = function () {
+    var input = document.getElementById("url");
+    input.select();
+    if (navigator.clipboard) navigator.clipboard.writeText(repo);
+    else document.execCommand("copy");
+    this.textContent = "Copied";
+    var btn = this;
+    setTimeout(function () { btn.textContent = "Copy"; }, 1500);
+  };
+})();
+</script>
+</body>
+</html>
