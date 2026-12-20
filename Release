@@ -7,14 +7,14 @@ Architectures: iphoneos-arm
 Components: main
 Description: physmath Cydia repository
 MD5Sum:
- b91d5bcb234fc7536f7b840bf195c93b 23366 Packages
- 53054307ee4f3639090cf52ebcb5d999 4596 Packages.gz
- 3499f9fc72fd59fb953292424cb2334e 4952 Packages.bz2
+ eae6ed6037c211bae222566d6240895a 23159 Packages
+ 8c9e6098fd8ba37f50ff1daf9d1d4f48 4494 Packages.gz
+ 64bed9bc720e5418542e29237a9cb9aa 4864 Packages.bz2
 SHA1:
- 231a8e70079eb6a2b540fe49b0f71053edd967f8 23366 Packages
- a0ba6e0ee8b48a366ec90361a0a2587ca6ced27a 4596 Packages.gz
- fa2b6f189e766258ad334c44721dbadd3747eb0b 4952 Packages.bz2
+ 4dacd42ece191ec0705292eba49c4a9e4ec049c2 23159 Packages
+ ce38c8157fc68bc43191d2a5d791c79c70e08054 4494 Packages.gz
+ 17259812e417e12d9f7e9309138a7b146d2d37c4 4864 Packages.bz2
 SHA256:
- 478a07c69fff7c6e29bbbba071726533103d809ee9177abd614fb449f3d65c8c 23366 Packages
- fcfda3eb48c762e861eea28fc3a8cc34c0be7bb91525658ebe15edda79b2a5fe 4596 Packages.gz
- e3d02254099fba8d5ac9c27950a0f20da4aa6e9042a3a015f18102d745b2edf5 4952 Packages.bz2
+ 54249cd19ce9f9479ed8ffe2abbaeff0863979be2a4d825f74b8cd88dd7b5af3 23159 Packages
+ daf0a803f1649992a1a2a35332bd998cb97af4b67f3ae1a1ff35fddd9d6578ce 4494 Packages.gz
+ be8a0b913359c55750ded5b94d8fd6abc65dee6f2a61feaf5bf2f33a9d8cd6cb 4864 Packages.bz2

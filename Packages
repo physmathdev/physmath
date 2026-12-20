@@ -24,7 +24,7 @@ Package: com.physmath.m3keyboard6
 Name: Material 3 Keyboard 6
 Version: 1.0.0
 Architecture: iphoneos-arm
-Description: Material 3 Expressive keyboard for iOS 6. Restyles every iOS 6 system keyboard and the Emoji keyboard (all languages and Emoji) with tonal surfaces, bold rounded keys, expressive press animations and dynamic accent colours. Includes switchable contrast levels (Standard / Medium / High), six Material You accent palettes and a hue-wheel colour picker for absolutely any contrast/accent colour. Also supports a custom photo keyboard background: keys become translucent glass so the picture remains visible, and the custom background can be disabled at any time. Optional falling snowflakes and flying Boykisser cats can be enabled in Settings. Caps/Shift letters are drawn larger, lowercase letters smaller, and the active Shift/Caps Lock key is highlighted. Contrast can be changed from Settings or directly on the keyboard with three-finger swipes: left/right changes contrast, up/down changes accent colour. Requires a jailbroken iOS 6 device with MobileSubstrate.
+Description: Material 3 Expressive keyboard for iOS 6. Restyles every iOS 6 system keyboard and the Emoji keyboard (all languages and Emoji) with tonal surfaces, bold rounded keys, expressive press animations and dynamic accent colours. Includes six Material You accent palettes and a hue-wheel colour picker for absolutely any contrast/accent colour. Also supports a custom photo keyboard background: keys become translucent glass so the picture remains visible, and the custom background can be disabled at any time. Optional falling snowflakes and flying Boykisser cats can be enabled in Settings. Caps/Shift letters are drawn larger, lowercase letters smaller, and the active Shift/Caps Lock key is highlighted. Requires a jailbroken iOS 6 device with MobileSubstrate.
 Maintainer: physmath <physmathdev@users.noreply.github.com>
 Author: physmath <physmathdev@users.noreply.github.com>
 Section: Tweaks
@@ -32,13 +32,13 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>
 Homepage: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
 Depiction: https://physmathdev.github.io/physmath/depictions/m3keyboard6/
 Icon: file:///Library/PreferenceBundles/M3Keyboard6Preferences.bundle/icon@full.png
-Date: Sun, 20 Dec 2026 17:36:14 GMT
-Installed-Size: 488
+Date: Sun, 20 Dec 2026 17:54:00 GMT
+Installed-Size: 456
 Filename: debs/com.physmath.m3keyboard6_1.0.0_iphoneos-arm.deb
-Size: 98628
-MD5sum: 28e4941692c27f15f3f86381099929d4
-SHA1: b193add8cb4d46dcf185d9b0b40b77e3873a3e9e
-SHA256: 5706d109a99cce9c5ed8b0917b0aea84d1219f7baa420a35d58ab00a4ebbe2e4
+Size: 91492
+MD5sum: 1f62eb0cd1e52d8ea50ac20b4341a99d
+SHA1: 5e93c4c94a0b1b917ea566b866bb437f9aebd2f3
+SHA256: 9c168887eeb64795212fccb09e87729bb793acd6a3e19294e0467f6ca90851bd
 
 Package: com.physmath.novibrate
 Name: NoVibrate
