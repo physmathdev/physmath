@@ -48,7 +48,7 @@
     <img src="icon.png" alt="AniTime6 icon">
     <div>
       <h1>AniTime6</h1>
-      <div class="sub">AniTime for iOS 6 · v1.1.0 · physmath</div>
+      <div class="sub">AniTime for iOS 6 · v1.1.1 · physmath</div>
     </div>
   </div>
 
@@ -96,6 +96,15 @@
       <div class="shot"><img src="preview.gif" alt="AniTime6 animated preview"><span>Animated preview (GIF)</span></div>
     </div>
     <p class="muted">Preview based on the original AniTime sprites and the iOS 6 lock screen layout.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's new in 1.1.1</h2>
+    <ul>
+      <li>Fixed the SpringBoard respring loop caused by recursively triggering lock-screen date-header creation during layout.</li>
+      <li>The tweak now reads the lock-screen date header and its labels directly through their ivars instead of invoking lazy getters from inside layout callbacks.</li>
+      <li>Keeps the 1.1.0 fixes: no duplicate date on minute changes, and the anime clock stays visible below the lock-screen media controls.</li>
+    </ul>
   </div>
 
   <div class="card">
