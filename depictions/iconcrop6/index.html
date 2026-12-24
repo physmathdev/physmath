@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IconCrop6 (iOS 6) — physmath</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f6f6fb; color: #1c1c22; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  .back { color: #6b6b76; text-decoration: none; font-size: 14px; }
+  .back:hover { color: #6c5ce7; }
+  .hero { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; margin: 26px 0 22px; }
+  .hero img { width: 104px; height: 104px; border-radius: 23px; box-shadow: 0 10px 28px rgba(0,0,0,.18); margin-right: 18px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .hero h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+  .hero .sub { color: #6b6b76; font-size: 14px; }
+  .badges { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 0 24px; }
+  .badge { background: #ffffff; border: 1px solid rgba(128,128,128,.22); color: #6b6b76; border-radius: 999px; padding: 5px 11px; font-size: 12px; margin: 0 6px 6px 0; }
+  .card { background: #ffffff; border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .card h2 { margin: 0 0 10px; font-size: 17px; }
+  .card p { margin: 0 0 10px; font-size: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  li { margin: 4px 0; }
+  ol { margin: 0; padding-left: 20px; font-size: 14px; }
+  .source { display: -webkit-box; display: -webkit-flex; display: flex; margin-top: 12px; }
+  .source input { -webkit-flex: 1; flex: 1; min-width: 0; padding: 11px 13px; border-radius: 12px; border: 1px solid rgba(128,128,128,.35); background: #f6f6fb; color: #1c1c22; font: inherit; font-size: 13px; }
+  .source button, .btn { padding: 11px 15px; border: 0; border-radius: 12px; background: #6c5ce7; color: #fff; font: inherit; font-weight: 600; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+  .source button { margin-left: 8px; }
+  .source button:hover, .btn:hover { filter: brightness(1.1); }
+  .buttons { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-top: 14px; }
+  .buttons .btn { margin: 0 8px 8px 0; }
+  .btn.secondary { background: transparent; color: #6c5ce7; border: 1px solid #6c5ce7; }
+  .muted { color: #6b6b76; font-size: 13px; }
+  footer { margin-top: 34px; text-align: center; color: #6b6b76; font-size: 13px; }
+  a { color: #6c5ce7; }
+  code { font-size: 13px; }
+  .pill-list { list-style: none; padding-left: 0; }
+  .pill-list li { padding-left: 24px; position: relative; }
+  .pill-list li:before { content: "•"; position: absolute; left: 6px; color: #6c5ce7; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../">← physmath repository</a>
+
+  <div class="hero">
+    <img src="icon.png" alt="IconCrop6 icon">
+    <div>
+      <h1>IconCrop6</h1>
+      <div class="sub">Custom app icons, labels and cropping for iOS 6 · v1.0.0 · physmath</div>
+    </div>
+  </div>
+
+  <div class="badges">
+    <span class="badge">iOS 6.0 – 6.1.x</span>
+    <span class="badge">iPhone &amp; iPod touch</span>
+    <span class="badge">Tweaks</span>
+    <span class="badge">iphoneos-arm</span>
+    <span class="badge">Free</span>
+  </div>
+
+  <div class="card">
+    <h2>About</h2>
+    <p><strong>IconCrop6</strong> lets you replace any app icon on the iOS 6 Home Screen and rename its label — directly from Settings, without respringing.</p>
+    <ul>
+      <li><strong>Applications list:</strong> every visible system and user app with its real icon and localized name.</li>
+      <li><strong>Choose Photo &amp; Crop:</strong> pick a photo from Photos and open the custom crop screen.</li>
+      <li><strong>Crop Current Icon:</strong> crop the current icon directly (custom icon if set, otherwise the app's bundled icon) without choosing a photo.</li>
+      <li><strong>Custom crop screen:</strong> drag with one finger, pinch to zoom, rule-of-thirds grid and the authentic iOS 6 rounded icon frame (20 px radius on 114 px).</li>
+      <li><strong>Rename Icon:</strong> change the Home Screen label; leave the field empty to restore the original name.</li>
+      <li><strong>Reset to Default:</strong> restores both the original icon and the original name.</li>
+      <li><strong>Respring SpringBoard:</strong> a dedicated button at the bottom of the settings list.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Resolution &amp; live updates</h2>
+    <ul>
+      <li>The master square is saved at the <strong>native resolution of the cropped region</strong> — no forced 512 px downscale and no unnecessary re-encode. Photos are not shrunk to 1600 px; the cap is 4096 px, above any iOS 6 camera photo.</li>
+      <li>SpringBoard and Settings previews decode a downsampled copy with ImageIO, so the full-resolution master stays available for re-crops without inflating SpringBoard memory.</li>
+      <li>Icons are applied through <code>SBIcon -getIconImage:</code> on the original iOS 6 icon canvas (118×120 px @2x on iPhone).</li>
+      <li>Renaming hooks <code>SBApplicationIcon -displayName</code> and <code>SBIcon -displayName</code>.</li>
+      <li>Saving an icon, renaming or resetting posts a Darwin notification; SpringBoard clears its caches, reloads icons and refreshes labels immediately — no respring needed.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Usage</h2>
+    <ol>
+      <li>Open <strong>Settings → IconCrop6</strong>.</li>
+      <li>Tap an application.</li>
+      <li>Use <strong>Choose Photo &amp; Crop</strong> or <strong>Crop Current Icon</strong>, then drag/pinch and tap <strong>Choose</strong>.</li>
+      <li>Use <strong>Rename Icon…</strong> to change the Home Screen label.</li>
+      <li>Use <strong>Reset to Default</strong> to restore the original icon and name, or <strong>Respring SpringBoard</strong> at the bottom of the app list.</li>
+    </ol>
+    <p class="muted">Icons are stored in <code>/var/mobile/Library/IconCrop6/Icons/&lt;bundle id&gt;.png</code> and names in <code>/var/mobile/Library/IconCrop6/Names/&lt;bundle id&gt;.txt</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's new in 1.0.0</h2>
+    <ul>
+      <li>First public release: custom app icons with a built-in pan/pinch crop editor and the iOS 6 rounded icon mask.</li>
+      <li>Crop a new photo or the current icon without opening Photos; save at full native cropped resolution.</li>
+      <li>Rename Home Screen labels and reset icon + name to default.</li>
+      <li>Live SpringBoard updates via Darwin notification and a Respring SpringBoard button in Settings.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Add the source below in Cydia, Sileo or Zebra.</li>
+      <li>Search for <strong>IconCrop6</strong> and install it.</li>
+      <li>SpringBoard resprings automatically; open <strong>Settings → IconCrop6</strong>.</li>
+    </ol>
+    <div class="source">
+      <input id="url" readonly>
+      <button id="copy">Copy</button>
+    </div>
+    <div class="buttons">
+      <a class="btn" id="sileo" href="#">Add to Sileo</a>
+      <a class="btn secondary" id="cydia" href="#">Add to Cydia</a>
+    </div>
+    <p class="muted">Package <code>com.physmath.iconcrop6</code> · iOS 6.0–6.1.x · MobileSubstrate and PreferenceLoader required.</p>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul>
+      <li>Jailbroken iOS 6.0 – 6.1.x (armv7 / armv7s) with MobileSubstrate and PreferenceLoader.</li>
+      <li>iPhone and iPod touch. The crop editor and Settings pane work on iPad, but the package is built and tuned for iPhone/iPod touch.</li>
+      <li>The custom icon is drawn without an extra iOS 6 gloss overlay — add gloss to the source image if you want it.</li>
+    </ul>
+  </div>
+
+  <footer>physmath repository · <a href="../../">physmathdev.github.io/physmath</a></footer>
+</div>
+
+<script>
+(function () {
+  var repo = "https://physmathdev.github.io/physmath/";
+  document.getElementById("url").value = repo;
+  document.getElementById("sileo").href = "sileo://source/" + repo;
+  document.getElementById("cydia").href = "cydia://url/https://cydia.saurik.com/api/share#?source=" + encodeURIComponent(repo);
+  document.getElementById("copy").onclick = function () {
+    var input = document.getElementById("url");
+    input.select();
+    if (navigator.clipboard) navigator.clipboard.writeText(repo);
+    else document.execCommand("copy");
+    this.textContent = "Copied";
+    var btn = this;
+    setTimeout(function () { btn.textContent = "Copy"; }, 1500);
+  };
+})();
+</script>
+</body>
+</html>

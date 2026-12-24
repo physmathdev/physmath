@@ -42,6 +42,26 @@ MD5sum: 2a80ab88279cfc16951f0935758f6772
 SHA1: 9a7af603c7871ea08ebcabeaa81f57ba3ee8b621
 SHA256: 7328249d80586e4829080c2da4a4fc40bc02427d1671b8a6b0265485a30576a3
 
+Package: com.physmath.iconcrop6
+Name: IconCrop6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Change app icons and labels on the iOS 6 Home Screen. Settings shows a list of installed applications; pick an app, choose a photo or crop the current icon directly without picking a photo, pan and pinch inside a rounded iOS 6 icon frame, apply the cropped square at full native resolution, rename the Home Screen label, reset to default, or respring SpringBoard from the settings pane. Changes apply live without respring.
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 6.0), firmware (<< 7.0)
+Homepage: https://physmathdev.github.io/physmath/depictions/iconcrop6/
+Depiction: https://physmathdev.github.io/physmath/depictions/iconcrop6/
+Icon: file:///Library/PreferenceBundles/IconCrop6Preferences.bundle/icon@full.png
+Date: Thu, 24 Dec 2026 11:37:46 GMT
+Installed-Size: 424
+Filename: debs/com.physmath.iconcrop6_1.0.0_iphoneos-arm.deb
+Size: 109622
+MD5sum: af821aa03a824dce00e345ccc2a00447
+SHA1: 41c98aeef68d0b7771b326d411e3c546a623d22b
+SHA256: cd2fbf27ac57b8e290000ad95e0baac144ab2c7acbb110a1c5127a5b70c5d4c1
+
 Package: com.physmath.m3keyboard6
 Name: Material 3 Keyboard 6
 Version: 1.0.0
