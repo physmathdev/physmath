@@ -11,7 +11,7 @@
 
 <p align="center">
   <img alt="iOS 5–10" src="https://img.shields.io/badge/iOS-5.0%E2%80%9310-ff375f?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="5 packages" src="https://img.shields.io/badge/packages-5-6c5ce7?style=for-the-badge">
+  <img alt="6 packages" src="https://img.shields.io/badge/packages-6-6c5ce7?style=for-the-badge">
   <img alt="GitHub Pages" src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
@@ -44,6 +44,7 @@ paste the URL above, then install anything from the list below.
 | <img src="assets/m3keyboard6.png" width="40" alt=""> | [**Material 3 Keyboard 6**](https://physmathdev.github.io/physmath/depictions/m3keyboard6/)<br><sub>iOS 6</sub> | `1.0.0` | Material 3 Expressive keyboard for iOS 6: all system languages and the Emoji keyboard restyled with tonal rounded keys, press animations, a full hue-wheel custom accent colour, translucent glass keys over a custom photo background, falling snowflakes and Boykisser cats, plus live Settings. |
 | <div align="center" style="font-size:26px">🔇</div> | **NoVibrate**<br><sub>iOS 6</sub> | `1.0.0` | Silences every vibration on iOS 6 — ring, silent, alerts, apps, charging and calls — while all sounds keep working. |
 | <img src="assets/volumehud26.png" width="40" alt=""> | [**VolumeHUD26**](https://physmathdev.github.io/physmath/depictions/volumehud26/)<br><sub>iOS 6</sub> | `1.0.0` | Replaces the old square volume and ring/silent HUDs with the compact iOS 13–18 pill next to the volume buttons: translucent track, speaker/headphone/bell glyph, slide-in animation, collapses into a thin bar after a second. Portrait and landscape. |
+| <img src="assets/hayday.png" width="40" alt=""> | [**Hay Day Offline**](https://physmathdev.github.io/physmath/depictions/hayday/)<br><sub>iOS 5.1.1+</sub> | `1.31.2-3` | Hay Day 1.31.2 running fully offline on old iOS: persistent farm, name, tutorial, inventory and level saves; local Greg farm visit with tutorial progress saved; Facebook login UI and push notifications removed; rounded cropped app icons. Tested on iPhone 4S (iOS 6.1.3). |
 
 <sub>Older versions stay available in Cydia’s version picker.</sub>
 

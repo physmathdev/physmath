@@ -99,3 +99,22 @@ Size: 74656
 MD5sum: 77f40f70e5d9698dc8c1d77d2ebd0806
 SHA1: d509a88a1c31be05016878c92e0dd2f966352ec4
 SHA256: 1a7b3728aee0fb8162a14f58bb58760f206cf5021f28b3c4737d9781dd18af80
+
+Package: com.supercell.hayday.offline
+Name: Hay Day Offline
+Version: 1.31.2-3
+Architecture: iphoneos-arm
+Description: Hay Day 1.31.2 offline build with persistent saves and no push notifications
+Maintainer: physmath <physmathdev@users.noreply.github.com>
+Author: physmath <physmathdev@users.noreply.github.com>
+Section: Games
+Depends: firmware (>= 5.1.1)
+Icon: file:///Applications/Hay Day.app/Icon-120.png
+Date: Sun, 27 Dec 2026 15:50:01 GMT
+Installed-Size: 103000
+Filename: debs/com.supercell.hayday.offline_1.31.2-3_iphoneos-arm.deb
+Size: 93083760
+MD5sum: 48ddde0ed84a06ecabd836d6491c39b2
+SHA1: de1756362d5319981d979dad07131038dcad93c7
+SHA256: 157270e1c3271c11030eb061a42ac1990575e611151de3f67fe84db52a160247
+Priority: optional
