@@ -11,7 +11,7 @@
 
 <p align="center">
   <img alt="iOS 5–10" src="https://img.shields.io/badge/iOS-5.0%E2%80%9310-ff375f?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="6 packages" src="https://img.shields.io/badge/packages-7-6c5ce7?style=for-the-badge">
+  <img alt="7 packages" src="https://img.shields.io/badge/packages-7-6c5ce7?style=for-the-badge">
   <img alt="GitHub Pages" src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
