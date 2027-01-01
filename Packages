@@ -20,6 +20,26 @@ MD5sum: 2a80ab88279cfc16951f0935758f6772
 SHA1: 9a7af603c7871ea08ebcabeaa81f57ba3ee8b621
 SHA256: 7328249d80586e4829080c2da4a4fc40bc02427d1671b8a6b0265485a30576a3
 
+Package: com.physmath.dynamicisland6
+Name: Dynamic Island 6
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Dynamic Island capsule for iOS 6.x with three selectable island styles (Classic Flat, Material 3 Expressive, Skeuomorphic), configurable fill/accent, real tappable media buttons, per-app visibility filtering, interactive reduced lock-screen presentation, media, recording and charging-only battery integrations plus localhost bridge and demo providers. Clock timer/stopwatch integration removed.
+Maintainer: physmath
+Author: physmath
+Section: Tweaks
+Depends: firmware (>= 6.0), mobilesubstrate, preferenceloader
+Homepage: https://physmathdev.github.io/physmath/depictions/dynamicisland6/
+Depiction: https://physmathdev.github.io/physmath/depictions/dynamicisland6/
+Icon: file:///Library/PreferenceBundles/DynamicIsland6Prefs.bundle/icon@full.png
+Date: Fri, 01 Jan 2027 19:17:04 GMT
+Installed-Size: 992
+Filename: debs/com.physmath.dynamicisland6_0.1.0_iphoneos-arm.deb
+Size: 307080
+MD5sum: fbecd725824c4850ac43d16022be1720
+SHA1: f9a31338d486e76782fc4b9256a71dcdaf8232f5
+SHA256: 73b6b81d698e8a8e1aeda0bfbf58b5e43ecc46cd5fb14e3f40a30679fd95172f
+
 Package: com.physmath.iconcrop6
 Name: IconCrop6
 Version: 1.0.0
